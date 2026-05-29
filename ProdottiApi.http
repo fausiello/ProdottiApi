@@ -1,0 +1,6 @@
+@ProdottiApi_HostAddress = http://localhost:5187
+
+GET {{ProdottiApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
